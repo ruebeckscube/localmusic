@@ -12,9 +12,8 @@
 
         <h2>Posting shows</h2>
         {% accordion_element title="How do I create an artist profile/get access to post shows?" %}
-        There are two ways to get artist access! If you know somebody who already has artist access, they
-        can invite you via their Settings page (or via the concert creation page if
-        you have a show coming up together). If not, go to your
+        Make an account, and you will be prompted to create an artist profile. If you already have
+        an account, go to your
         <a class="link" href="{% url 'findshows:user_settings' %}">Settings</a> page
         and click <em>Create Artist Profile</em>. A mod will review your profile for verification
         as soon as possible.
@@ -23,7 +22,7 @@
         {% accordion_element title="How do I post a show?" %}
         Log in; from the menu, go to your
         <a class="link" href="{% url 'findshows:artist_dashboard' %}">artist dashboard</a>
-        and click <em>Create new show listing</em>. Fill out all of the information about
+        and click <em>New show listing</em>. Fill out all of the information about
         the show. Content from your artist profile and the profiles of other artists on the
         bill will be automatically populated in the concert listing.
         {% endaccordion_element %}
